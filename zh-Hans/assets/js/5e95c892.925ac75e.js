@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkspidermemos_open_docs=self.webpackChunkspidermemos_open_docs||[]).push([["1668"],{32631(e,s,r){r.r(s),r.d(s,{default:()=>u});var c=r(40159);r(2503);var o=r(13526),a=r(39586),d=r(65501),n=r(2828),p=r(33499);function u(e){return(0,c.jsx)(a.e3,{className:(0,o.A)(d.G.wrapper.docsPages),children:(0,c.jsx)(p.A,{children:(0,n.v)(e.route.routes)})})}}}]);

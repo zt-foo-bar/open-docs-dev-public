@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>织个网 开放平台 Blog</title>
+        <link>https://open.spidermemos.com/zh-Hans/changelog</link>
+        <description>织个网 开放平台 Blog</description>
+        <lastBuildDate>Mon, 09 Nov 2026 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>zh-Hans</language>
+        <item>
+            <title><![CDATA[笔记、待办、联系人与语义检索接口上线]]></title>
+            <link>https://open.spidermemos.com/zh-Hans/changelog/2026/11/09/first-business-apis</link>
+            <guid>https://open.spidermemos.com/zh-Hans/changelog/2026/11/09/first-business-apis</guid>
+            <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[开放平台发布首批业务接口：]]></description>
+            <content:encoded><![CDATA[<p>开放平台发布首批业务接口：</p>
+<!-- -->
+<ul>
+<li class=""><strong>鉴权</strong> — <code>authCreateToken</code> 用 SecretID / SecretKey 换取两小时有效的访问令牌。</li>
+<li class=""><strong>空间</strong> — 只读接口：空间列表、详情与历史分页。</li>
+<li class=""><strong>笔记、待办、联系人</strong> — 完整的增删改查，带历史修订、乐观并发（<code>baseRevision</code> 不一致返回 <code>REVISION_CONFLICT</code>）与创建幂等（<code>Idempotency-Key</code>、<code>clientRef</code>）。</li>
+<li class=""><strong>检索</strong> — <code>searchData</code> 跨待办、笔记与联系人做自然语言检索。</li>
+<li class=""><strong>开发指南</strong> — 新增<a class="" href="https://open.spidermemos.com/zh-Hans/docs/quickstart">快速开始</a>，覆盖密钥、令牌、响应壳、授权范围、分页、修订与限流。</li>
+</ul>
+<p>本次全部是新增内容：没有接口、参数或字段被改名或删除，与上一版契约的比对没有破坏性变更。限流默认每个密钥每秒 10 次、每天 10,000 次，可在控制台按密钥覆盖。</p>]]></content:encoded>
+            <category>发布</category>
+        </item>
+        <item>
+            <title><![CDATA[开放平台文档站上线]]></title>
+            <link>https://open.spidermemos.com/zh-Hans/changelog/2026/10/13/site-launch</link>
+            <guid>https://open.spidermemos.com/zh-Hans/changelog/2026/10/13/site-launch</guid>
+            <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[开放平台文档站首次发布：]]></description>
+            <content:encoded><![CDATA[<p>开放平台文档站首次发布：</p>
+<!-- -->
+<ul>
+<li class=""><strong>开发指南</strong> — 接入流程与开放能力说明。</li>
+<li class=""><strong>API 参考</strong> — 由 <code>openapi/open-api.json</code>（构建期从后端同步的事实源）自动生成，覆盖 Foobar 等首批接口。</li>
+<li class=""><strong>变更日志</strong> — 本页面。后续契约的破坏性 / 非破坏性变更都会在这里记录；破坏性变更清单由 <code>scripts/check-breaking.mjs</code> 的契约比对产出。</li>
+</ul>]]></content:encoded>
+            <category>发布</category>
+        </item>
+    </channel>
+</rss>

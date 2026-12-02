@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>Spider Memos Open Platform Blog</title>
+        <link>https://open.spidermemos.com/changelog</link>
+        <description>Spider Memos Open Platform Blog</description>
+        <lastBuildDate>Mon, 09 Nov 2026 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>en</language>
+        <item>
+            <title><![CDATA[Notes, todos, contacts and semantic search APIs]]></title>
+            <link>https://open.spidermemos.com/changelog/2026/11/09/first-business-apis</link>
+            <guid>https://open.spidermemos.com/changelog/2026/11/09/first-business-apis</guid>
+            <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The open platform now publishes its first batch of business APIs:]]></description>
+            <content:encoded><![CDATA[<p>The open platform now publishes its first batch of business APIs:</p>
+<!-- -->
+<ul>
+<li class=""><strong>Auth</strong> — <code>authCreateToken</code> exchanges a SecretID/SecretKey pair for a two-hour bearer token.</li>
+<li class=""><strong>Spaces</strong> — read-only endpoints to list spaces, read one, and page through its history.</li>
+<li class=""><strong>Notes, todos and contacts</strong> — create, read, update and delete, with revision history, optimistic concurrency (<code>baseRevision</code>, otherwise <code>REVISION_CONFLICT</code>) and idempotent creates (<code>Idempotency-Key</code> and <code>clientRef</code>).</li>
+<li class=""><strong>Search</strong> — <code>searchData</code> answers natural-language queries across todos, notes and contacts.</li>
+<li class=""><strong>Developer guide</strong> — a new <a class="" href="https://open.spidermemos.com/docs/quickstart">Quickstart</a> covering keys, tokens, the response envelope, scopes, pagination, revisions and limits.</li>
+</ul>
+<p>Every change is additive: no operation, parameter or field was renamed or removed, and the contract diff against the previous specification reports no breaking changes. Rate limits default to 10 requests per second and 10,000 calls per day per key; both can be overridden per key in the console.</p>]]></content:encoded>
+            <category>Release</category>
+        </item>
+        <item>
+            <title><![CDATA[Open Platform Docs Site Launch]]></title>
+            <link>https://open.spidermemos.com/changelog/2026/10/13/site-launch</link>
+            <guid>https://open.spidermemos.com/changelog/2026/10/13/site-launch</guid>
+            <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The open platform documentation site is now live:]]></description>
+            <content:encoded><![CDATA[<p>The open platform documentation site is now live:</p>
+<!-- -->
+<ul>
+<li class=""><strong>Guides</strong> — onboarding flow and available open capabilities.</li>
+<li class=""><strong>API Reference</strong> — generated from <code>openapi/open-api.json</code>, the source of truth synced from the backend at build time, covering the first batch of endpoints such as Foobar.</li>
+<li class=""><strong>Changelog</strong> — this page. Breaking and non-breaking changes to the public contract are recorded here; the breaking-change list comes from the contract diff in <code>scripts/check-breaking.mjs</code>.</li>
+</ul>]]></content:encoded>
+            <category>Release</category>
+        </item>
+    </channel>
+</rss>

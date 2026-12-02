@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>織個網開放平台 Blog</title>
+        <link>https://open.spidermemos.com/zh-Hant/changelog</link>
+        <description>織個網開放平台 Blog</description>
+        <lastBuildDate>Mon, 09 Nov 2026 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>zh-Hant</language>
+        <item>
+            <title><![CDATA[筆記、待辦、聯絡人與語義檢索介面上線]]></title>
+            <link>https://open.spidermemos.com/zh-Hant/changelog/2026/11/09/first-business-apis</link>
+            <guid>https://open.spidermemos.com/zh-Hant/changelog/2026/11/09/first-business-apis</guid>
+            <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[開放平台發布首批業務介面：]]></description>
+            <content:encoded><![CDATA[<p>開放平台發布首批業務介面：</p>
+<!-- -->
+<ul>
+<li class=""><strong>鑑權</strong> — <code>authCreateToken</code> 用 SecretID / SecretKey 換取兩小時有效的存取權杖。</li>
+<li class=""><strong>空間</strong> — 唯讀介面：空間列表、詳情與歷史分頁。</li>
+<li class=""><strong>筆記、待辦、聯絡人</strong> — 完整的增刪改查，帶歷史修訂、樂觀併發（<code>baseRevision</code> 不一致回傳 <code>REVISION_CONFLICT</code>）與建立冪等（<code>Idempotency-Key</code>、<code>clientRef</code>）。</li>
+<li class=""><strong>檢索</strong> — <code>searchData</code> 跨待辦、筆記與聯絡人做自然語言檢索。</li>
+<li class=""><strong>開發指南</strong> — 新增<a class="" href="https://open.spidermemos.com/zh-Hant/docs/quickstart">快速開始</a>，涵蓋金鑰、權杖、回應殼、授權範圍、分頁、修訂與限流。</li>
+</ul>
+<p>本次全部是新增內容：沒有介面、參數或欄位被改名或刪除，與上一版契約的比對沒有破壞性變更。限流預設每個金鑰每秒 10 次、每天 10,000 次，可在主控台按金鑰覆蓋。</p>]]></content:encoded>
+            <category>發佈</category>
+        </item>
+        <item>
+            <title><![CDATA[開放平臺文檔站上線]]></title>
+            <link>https://open.spidermemos.com/zh-Hant/changelog/2026/10/13/site-launch</link>
+            <guid>https://open.spidermemos.com/zh-Hant/changelog/2026/10/13/site-launch</guid>
+            <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[開放平臺文檔站首次發布：]]></description>
+            <content:encoded><![CDATA[<p>開放平臺文檔站首次發布：</p>
+<!-- -->
+<ul>
+<li class=""><strong>開發指南</strong> — 接入流程與開放能力說明。</li>
+<li class=""><strong>API 參考</strong> — 由 <code>openapi/open-api.json</code>（建置期從後端同步的事實來源）自動生成，涵蓋 Foobar 等首批介面。</li>
+<li class=""><strong>變更日誌</strong> — 本頁面。後續契約的破壞性 / 非破壞性變更都會記錄在這裡；破壞性變更清單由 <code>scripts/check-breaking.mjs</code> 的契約比對產出。</li>
+</ul>]]></content:encoded>
+            <category>發佈</category>
+        </item>
+    </channel>
+</rss>
