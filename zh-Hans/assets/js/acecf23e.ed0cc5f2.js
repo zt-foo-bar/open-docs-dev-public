@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunktowerta_open_docs=self.webpackChunktowerta_open_docs||[]).push([["3220"],{1912(e){e.exports=JSON.parse('{"blogBasePath":"/zh-Hans/changelog","blogTitle":"\u53D8\u66F4\u65E5\u5FD7","authorsListPath":"/zh-Hans/changelog/authors"}')}}]);

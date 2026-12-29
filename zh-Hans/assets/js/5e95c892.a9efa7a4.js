@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunktowerta_open_docs=self.webpackChunktowerta_open_docs||[]).push([["1668"],{98609(e,r,s){s.r(r),s.d(r,{default:()=>d});var a=s(40159);s(2503);var t=s(13526),c=s(21137),o=s(90934),n=s(83433),u=s(9430);function d(e){return(0,a.jsx)(c.e3,{className:(0,t.A)(o.G.wrapper.docsPages),children:(0,a.jsx)(u.A,{children:(0,n.v)(e.route.routes)})})}}}]);
